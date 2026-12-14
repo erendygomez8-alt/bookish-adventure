@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<roblox version="4">
+  <External>null</External>
+  <External>nil</External>
+  <Item class="Workspace" referent="{AAD24026-2132-4F73-A235-65754DF5B862}">
+    <Properties>
+      <string name="Name">Workspace</string>
+    </Properties>
+    
+    <Item class="Part" referent="{1F822744-E491-4D56-8092-557B37AA2D20}">
+      <Properties>
+        <string name="Name">PiezaPrincipal</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>0</X><Y>5</Y><Z>0</Z></CoordinateFrame>
+        <Vector3 name="size"><X>30</X><Y>2</Y><Z>30</Z></Vector3>
+        <Color3 name="Color"><R>0.05</R><G>0.4</G><B>1</B></Color3>
+        <token name="Material">256</token>
+        <bool name="Locked">false</bool>
+      </Properties>
+
+    <Item class="Part" referent="{FC198336-4F5F-4857-B756-7E97F1637EFE}">
+      <Properties>
+        <string name="Name">Pieza1</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>-8</X><Y>7</Y><Z>-8</Z></CoordinateFrame>
+        <Vector3 name="size"><X>5</X><Y>2</Y><Z>5</Z></Vector3>
+        <Color3 name="Color"><R>1</R><G>0</G><B>0</B></Color3>
+        <token name="Material">256</token>
+        <bool name="Locked">false</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{3463FB6E-BEBB-4DAA-A0A1-E196CECCA316}">
+      <Properties>
+        <string name="Name">Pieza2</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>0</X><Y>7</Y><Z>-8</Z></CoordinateFrame>
+        <Vector3 name="size"><X>5</X><Y>2</Y><Z>5</Z></Vector3>
+        <Color3 name="Color"><R>0</R><G>1</G><B>0</B></Color3>
+        <token name="Material">256</token>
+        <bool name="Locked">false</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{DF31273E-3EC0-437C-97D3-9BAF8636481A}">
+      <Properties>
+        <string name="Name">Pieza3</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>8</X><Y>7</Y><Z>-8</Z></CoordinateFrame>
+        <Vector3 name="size"><X>5</X><Y>2</Y><Z>5</Z></Vector3>
+        <Color3 name="Color"><R>1</R><G>1</G><B>0</B></Color3>
+        <token name="Material">256</token>
+        <bool name="Locked">false</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{28348B0A-C82F-41BA-944D-670F966575F6}">
+      <Properties>
+        <string name="Name">Pieza4</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>-8</X><Y>7</Y><Z>8</Z></CoordinateFrame>
+        <Vector3 name="size"><X>5</X><Y>2</Y><Z>5</Z></Vector3>
+        <Color3 name="Color"><R>0.6</R><G>0</G><B>1</B></Color3>
+        <token name="Material">256</token>
+        <bool name="Locked">false</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{E448DDBD-D1FF-47EE-ACD6-C933863F0940}">
+      <Properties>
+        <string name="Name">Pieza5</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>0</X><Y>7</Y><Z>8</Z></CoordinateFrame>
+        <Vector3 name="size"><X>5</X><Y>2</Y><Z>5</Z></Vector3>
+        <Color3 name="Color"><R>1</R><G>0.5</G><B>0</B></Color3>
+        <token name="Material">256</token>
+        <bool name="Locked">false</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{21C8E2D3-FB34-421E-8C1A-8401C83D01B8}">
+      <Properties>
+        <string name="Name">Pieza6</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>8</X><Y>7</Y><Z>8</Z></CoordinateFrame>
+        <Vector3 name="size"><X>5</X><Y>2</Y><Z>5</Z></Vector3>
+        <Color3 name="Color"><R>1</R><G>1</G><B>1</B></Color3>
+        <token name="Material">256</token>
+        <bool name="Locked">false</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{AF995A16-96C6-4ED5-B362-7A48958E9CF5}">
+      <Properties>
+        <string name="Name">Pieza7</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>0</X><Y>10</Y><Z>0</Z></CoordinateFrame>
+        <Vector3 name="size"><X>3</X><Y>4</Y><Z>3</Z></Vector3>
+        <Color3 name="Color"><R>0.07</R><G>0.07</G><B>0.07</B></Color3>
+        <token name="Material">256</token>
+        <bool name="Locked">false</bool>
+      </Properties>
+    </Item>
+    </Item>
+  </Item>
+</roblox>
